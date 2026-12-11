@@ -1,4 +1,4 @@
-[README_invoicing-software.md](https://github.com/user-attachments/files/36238762/README_invoicing-software.md)
+
 # Invoicing Software (Python, Tkinter, SQLite)
 
 A desktop invoicing application that manages business partners, products and invoices, and creates sales reports with charts. Built as a university group project for the **Developing Data Handling** course at the University of Debrecen. **Grade: 5 (top grade).**
